@@ -1,0 +1,92 @@
+/* ファイブフォース分析トレーニング — public pages. One file, no accent colour. */
+:root {
+  --bg: #231A14;
+  --ink: #FBF6F0;
+  --ink-2: rgba(251, 246, 240, 0.72);
+  --ink-3: rgba(251, 246, 240, 0.52);
+  --rule: rgba(251, 246, 240, 0.28);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "YuMincho", "Yu Mincho", "Noto Serif JP", serif;
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+  font-feature-settings: "palt" 0;
+}
+main, header.site, footer.site {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+header.site { padding-top: 40px; }
+header.site a.home {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 15px; text-decoration: none; color: var(--ink-2);
+}
+.stone {
+  display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--ink); flex: none;
+}
+main { padding-top: 32px; padding-bottom: 48px; }
+h1 {
+  font-weight: 600; font-size: 28px; line-height: 1.5; letter-spacing: 0.04em;
+  margin: 0 0 8px;
+}
+.dated { color: var(--ink-3); font-size: 14px; margin: 0 0 32px; }
+h2 {
+  font-weight: 600; font-size: 19px; line-height: 1.6;
+  margin: 44px 0 12px; padding-top: 20px;
+  border-top: 1px solid var(--rule);
+}
+h3 { font-weight: 600; font-size: 17px; margin: 28px 0 8px; }
+p { margin: 0 0 1em; }
+ul, ol { margin: 0 0 1em; padding-left: 1.4em; }
+li { margin: 0 0 0.4em; }
+a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 40px 0; }
+.lead { font-size: 19px; line-height: 1.8; }
+.note { color: var(--ink-2); font-size: 15px; }
+blockquote.terms {
+  margin: 12px 0 20px; padding: 14px 0 14px 16px;
+  border-left: 1px solid var(--rule);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  font-weight: 300; font-size: 15px; line-height: 1.8; color: var(--ink);
+}
+blockquote.terms p:last-child { margin-bottom: 0; }
+.todo {
+  border: 1px dashed var(--ink-3); padding: 0 6px; border-radius: 2px;
+}
+/* definition table (特商法) */
+dl.table { margin: 0; border-top: 1px solid var(--rule); }
+dl.table > div { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+dl.table dt { font-weight: 600; font-size: 15px; color: var(--ink-2); margin-bottom: 4px; }
+dl.table dd { margin: 0; }
+@media (min-width: 640px) {
+  dl.table > div { display: grid; grid-template-columns: 11rem 1fr; gap: 20px; }
+  dl.table dt { margin: 0; }
+}
+/* bibliography */
+ul.bib { list-style: none; padding: 0; }
+ul.bib li {
+  padding: 10px 0 10px 1.6em; text-indent: -1.6em;
+  border-bottom: 1px solid var(--rule); font-size: 15px; line-height: 1.75;
+}
+ul.bib li:first-child { border-top: 1px solid var(--rule); }
+ul.bib i { font-style: italic; }
+nav.toc ul { list-style: none; padding: 0; margin: 0 0 8px; }
+nav.toc li { margin: 0 0 4px; }
+footer.site {
+  padding-top: 24px; padding-bottom: 48px;
+  border-top: 1px solid var(--rule);
+  font-size: 14px; color: var(--ink-2);
+}
+footer.site ul { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+footer.site a { color: var(--ink-2); }
